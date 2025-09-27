@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Layout</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    div class="container">
+       <div class="box">Box1</div>
+       <div class="box">Box2</div>
+       <div class="box">Box3</div>
+    </div>
+</body>
+</html>
+      h1 {
+          color: darkblue; /* Text color */
+          font-size: 36px; /* Font size */
+          border: 2px solid black; /* Adding a solid black border */
+          padding; 10px; /* Adding space inside the border */
+          background-color: lightyellow; /* Background color for heading */
+          text-align: center; /*  Center the text  */
+      }
+                /* Styling a paragraph/*
+      p {
+          color: darkgreen; /* Text color */
+          font-size: 18px; /* Font size */
+          background-color: white; /* Background color */
+          padding; 15px; /* Padding around the text */
+          border: 1px dashed red; /* Adding a dashed red border */
+      }
+  </style>
+</head>
+<body>
+     <h1>Welcome to CSS Styling!</h1>
+     <p>This is a simple example of how to style HTML elements using CSS. We can change colors, fonts, backgrounds, and even add borders to make our page look more intresting!</p>
+
+</body>
+</html>
+
+
+
+
+
+
+    
+
+
+
+
+
